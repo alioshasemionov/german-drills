@@ -588,6 +588,22 @@
     }
     return arr;
   }
+  // one example per meaning (examples tagged "m"), then fill up to n as before
+  function perMeaning(list, n){
+    var groups = {}, order = [];
+    list.forEach(function(x){
+      if(typeof x.m !== "string") return;
+      if(!groups.hasOwnProperty(x.m)){ groups[x.m] = []; order.push(x.m); } groups[x.m].push(x);
+    });
+    var picked = order.map(function(k){ var g = groups[k]; return g[Math.floor(Math.random()*g.length)]; });
+    var rest = shuffle(list.filter(function(x){ return picked.indexOf(x) < 0; }));
+    return picked.concat(rest).slice(0, Math.max(n, picked.length));
+  }
+  function meaningCount(list){
+    var seen = {}, n = 0;
+    list.forEach(function(x){ if(x && typeof x.m === "string" && !seen.hasOwnProperty(x.m)){ seen[x.m] = 1; n++; } });
+    return n;
+  }
   function mk(tag, cls, text){
     var e = document.createElement(tag);
     if(cls) e.className = cls;
@@ -1011,7 +1027,7 @@
     }
     // examples
     els.examples.textContent = "";
-    shuffle(n.ex).slice(0, 2).forEach(function(x){
+    (meaningCount(n.ex) >= 2 ? perMeaning(n.ex, 2) : shuffle(n.ex).slice(0, 2)).forEach(function(x){
       var box = mk("div", "example");
       var de = mk("div", "example-de");
       de.setAttribute("lang", "de");

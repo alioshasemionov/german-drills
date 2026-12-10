@@ -16,10 +16,18 @@ window.VERB_FAMILIES = [
         "prefix": "aus",
         "word": "aussteigen",
         "gloss": "to get off, exit (a vehicle); to drop out",
-        "example": {
-          "de": "Sie ist an der nächsten Haltestelle ausgestiegen.",
-          "en": "She got off at the next stop."
-        }
+        "example": [
+          {
+            "de": "Sie ist an der nächsten Haltestelle ausgestiegen.",
+            "en": "She got off at the next stop.",
+            "m": "get off, exit (a vehicle)"
+          },
+          {
+            "de": "Er ist nach zwei Jahren aus dem Projekt ausgestiegen.",
+            "en": "He dropped out of the project after two years.",
+            "m": "drop out"
+          }
+        ]
       },
       {
         "prefix": "um",
@@ -154,10 +162,18 @@ window.VERB_FAMILIES = [
         "prefix": "be",
         "word": "bestehen",
         "gloss": "to pass (an exam); to consist of",
-        "example": {
-          "de": "Sie hat die Prüfung mit einer guten Note bestanden.",
-          "en": "She passed the exam with a good grade."
-        }
+        "example": [
+          {
+            "de": "Sie hat die Prüfung mit einer guten Note bestanden.",
+            "en": "She passed the exam with a good grade.",
+            "m": "pass (an exam)"
+          },
+          {
+            "de": "Die Mannschaft besteht aus elf Spielern.",
+            "en": "The team consists of eleven players.",
+            "m": "consist of"
+          }
+        ]
       },
       {
         "prefix": "zu",
@@ -196,10 +212,18 @@ window.VERB_FAMILIES = [
         "prefix": "ab",
         "word": "abnehmen",
         "gloss": "to lose weight; to take off, remove",
-        "example": {
-          "de": "Er nimmt durch das Training ab.",
-          "en": "He's losing weight from the training."
-        }
+        "example": [
+          {
+            "de": "Er nimmt durch das Training ab.",
+            "en": "He's losing weight from the training.",
+            "m": "lose weight"
+          },
+          {
+            "de": "Sie nimmt den Hut ab, wenn sie das Haus betritt.",
+            "en": "She takes off her hat when she enters the house.",
+            "m": "take off, remove"
+          }
+        ]
       },
       {
         "prefix": "zu",
@@ -232,10 +256,18 @@ window.VERB_FAMILIES = [
         "prefix": "an",
         "word": "annehmen",
         "gloss": "to accept, assume",
-        "example": {
-          "de": "Er nahm das Angebot sofort an.",
-          "en": "He accepted the offer immediately."
-        }
+        "example": [
+          {
+            "de": "Er nahm das Angebot sofort an.",
+            "en": "He accepted the offer immediately.",
+            "m": "accept"
+          },
+          {
+            "de": "Ich nehme an, dass er heute später kommt.",
+            "en": "I assume that he is coming later today.",
+            "m": "assume"
+          }
+        ]
       },
       {
         "prefix": "weg",
@@ -250,10 +282,18 @@ window.VERB_FAMILIES = [
         "prefix": "ver",
         "word": "vernehmen",
         "gloss": "to interrogate; to perceive (formal)",
-        "example": {
-          "de": "Die Polizei vernimmt den Zeugen.",
-          "en": "The police are questioning the witness."
-        }
+        "example": [
+          {
+            "de": "Die Polizei vernimmt den Zeugen.",
+            "en": "The police are questioning the witness.",
+            "m": "interrogate, question"
+          },
+          {
+            "de": "In der Stille vernahm er plötzlich ein leises Geräusch.",
+            "en": "In the silence he suddenly perceived a faint noise.",
+            "m": "perceive (formal)"
+          }
+        ]
       },
       {
         "prefix": "ent",
@@ -274,28 +314,57 @@ window.VERB_FAMILIES = [
         "prefix": "aus",
         "word": "ausgehen",
         "gloss": "to go out; to turn out (a result)",
-        "example": {
-          "de": "Wir sind gestern Abend mit Freunden ausgegangen.",
-          "en": "We went out with friends last night."
-        }
+        "example": [
+          {
+            "de": "Wir sind gestern Abend mit Freunden ausgegangen.",
+            "en": "We went out with friends last night.",
+            "m": "go out"
+          },
+          {
+            "de": "Das Spiel ist gestern 2:1 ausgegangen.",
+            "en": "The game ended 2-1 yesterday.",
+            "m": "turn out (a result)"
+          }
+        ]
       },
       {
         "prefix": "ein",
         "word": "eingehen",
         "gloss": "to arrive (formal); to shrink; to die (plants)",
-        "example": {
-          "de": "Im Büro geht jeden Morgen neue Post ein.",
-          "en": "New mail arrives at the office every morning."
-        }
+        "example": [
+          {
+            "de": "Im Büro geht jeden Morgen neue Post ein.",
+            "en": "New mail arrives at the office every morning.",
+            "m": "arrive (formal)"
+          },
+          {
+            "de": "Der Pullover ist in der Wäsche eingegangen.",
+            "en": "The sweater shrank in the wash.",
+            "m": "shrink"
+          },
+          {
+            "de": "Die Pflanze ist eingegangen, weil niemand sie gegossen hat.",
+            "en": "The plant died because nobody watered it.",
+            "m": "die (plants)"
+          }
+        ]
       },
       {
         "prefix": "an",
         "word": "angehen",
         "gloss": "to concern; to tackle (a problem)",
-        "example": {
-          "de": "Diese Angelegenheit ging ihn überhaupt nichts an.",
-          "en": "That matter was absolutely none of his business."
-        }
+        "example": [
+          {
+            "de": "Diese Angelegenheit ging ihn überhaupt nichts an.",
+            "en": "That matter was absolutely none of his business.",
+            "m": "concern"
+          },
+          {
+            "de": "Die Firma geht das Problem entschlossen an.",
+            "en": "The company tackles the problem resolutely.",
+            "m": "tackle (a problem)"
+          }
+        ]
       },
       {
         "prefix": "um",
@@ -346,10 +415,18 @@ window.VERB_FAMILIES = [
         "prefix": "nach",
         "word": "nachgehen",
         "gloss": "to pursue, look into; to be slow (a clock)",
-        "example": {
-          "de": "Der Detektiv ging jedem Hinweis sorgfältig nach.",
-          "en": "The detective carefully looked into every clue."
-        }
+        "example": [
+          {
+            "de": "Der Detektiv ging jedem Hinweis sorgfältig nach.",
+            "en": "The detective carefully looked into every clue.",
+            "m": "pursue, look into"
+          },
+          {
+            "de": "Meine Uhr geht fünf Minuten nach.",
+            "en": "My watch is five minutes slow.",
+            "m": "be slow (a clock)"
+          }
+        ]
       }
     ]
   },
@@ -415,10 +492,18 @@ window.VERB_FAMILIES = [
         "prefix": "weg",
         "word": "wegkommen",
         "gloss": "to get away; to be lost",
-        "example": {
-          "de": "Wir sind gerade noch rechtzeitig weggekommen.",
-          "en": "We got away just in time."
-        }
+        "example": [
+          {
+            "de": "Wir sind gerade noch rechtzeitig weggekommen.",
+            "en": "We got away just in time.",
+            "m": "get away"
+          },
+          {
+            "de": "Bei dem Umzug ist mir mein Ring weggekommen.",
+            "en": "My ring got lost during the move.",
+            "m": "be lost, go missing"
+          }
+        ]
       },
       {
         "prefix": "aus",
@@ -484,28 +569,62 @@ window.VERB_FAMILIES = [
         "prefix": "aus",
         "word": "ausmachen",
         "gloss": "to turn off; to agree on; to matter",
-        "example": {
-          "de": "Er macht den Fernseher vor dem Schlafen aus.",
-          "en": "He turns off the TV before going to sleep."
-        }
+        "example": [
+          {
+            "de": "Er macht den Fernseher vor dem Schlafen aus.",
+            "en": "He turns off the TV before going to sleep.",
+            "m": "turn off"
+          },
+          {
+            "de": "Wir haben ausgemacht, dass jeder etwas zum Essen mitbringt.",
+            "en": "We agreed that everyone would bring something to eat.",
+            "m": "agree on"
+          },
+          {
+            "de": "Es macht ihm nichts aus, wenn es regnet.",
+            "en": "It doesn't matter to him if it rains.",
+            "m": "matter"
+          }
+        ]
       },
       {
         "prefix": "an",
         "word": "anmachen",
         "gloss": "to turn on (a device/light); to hit on, flirt with (someone); to dress (a salad)",
-        "example": {
-          "de": "Sie machte die Lampe an, weil es dunkel wurde.",
-          "en": "She turned on the lamp because it was getting dark."
-        }
+        "example": [
+          {
+            "de": "Sie machte die Lampe an, weil es dunkel wurde.",
+            "en": "She turned on the lamp because it was getting dark.",
+            "m": "turn on (a device/light)"
+          },
+          {
+            "de": "Ein Fremder hat sie in der Bar angemacht.",
+            "en": "A stranger hit on her at the bar.",
+            "m": "hit on, flirt with (someone)"
+          },
+          {
+            "de": "Sie macht den Salat mit Essig und Öl an.",
+            "en": "She dresses the salad with vinegar and oil.",
+            "m": "dress (a salad)"
+          }
+        ]
       },
       {
         "prefix": "vor",
         "word": "vormachen",
         "gloss": "to demonstrate; to fool (someone)",
-        "example": {
-          "de": "Der Trainer hat uns die Übung genau vorgemacht.",
-          "en": "The coach demonstrated the exercise to us precisely."
-        }
+        "example": [
+          {
+            "de": "Der Trainer hat uns die Übung genau vorgemacht.",
+            "en": "The coach demonstrated the exercise to us precisely.",
+            "m": "demonstrate"
+          },
+          {
+            "de": "Du kannst mir nichts vormachen.",
+            "en": "You can't fool me.",
+            "m": "fool (someone)"
+          }
+        ]
       }
     ]
   },
@@ -553,10 +672,18 @@ window.VERB_FAMILIES = [
         "prefix": "er",
         "word": "erfahren",
         "gloss": "to find out, learn; to experience",
-        "example": {
-          "de": "Sie erfuhr die Wahrheit erst viel später.",
-          "en": "She only found out the truth much later."
-        }
+        "example": [
+          {
+            "de": "Sie erfuhr die Wahrheit erst viel später.",
+            "en": "She only found out the truth much later.",
+            "m": "find out, learn"
+          },
+          {
+            "de": "Er hat in seinem Leben viel Leid erfahren.",
+            "en": "He has experienced a lot of suffering in his life.",
+            "m": "experience"
+          }
+        ]
       },
       {
         "prefix": "vor",
@@ -586,10 +713,23 @@ window.VERB_FAMILIES = [
         "prefix": "aus",
         "word": "aussetzen",
         "gloss": "to suspend; to expose (to danger); to abandon",
-        "example": {
-          "de": "Die Firma setzt die Produktion für eine Woche aus.",
-          "en": "The company suspends production for a week."
-        }
+        "example": [
+          {
+            "de": "Die Firma setzt die Produktion für eine Woche aus.",
+            "en": "The company suspends production for a week.",
+            "m": "suspend"
+          },
+          {
+            "de": "Er setzt sich bei der Arbeit großer Gefahr aus.",
+            "en": "He exposes himself to great danger at work.",
+            "m": "expose (to danger)"
+          },
+          {
+            "de": "Sie haben den Hund im Wald ausgesetzt.",
+            "en": "They abandoned the dog in the forest.",
+            "m": "abandon"
+          }
+        ]
       },
       {
         "prefix": "ver",
@@ -613,19 +753,40 @@ window.VERB_FAMILIES = [
         "prefix": "um",
         "word": "umsetzen",
         "gloss": "to implement; to convert",
-        "example": {
-          "de": "Die Regierung setzte die Reform schnell um.",
-          "en": "The government quickly implemented the reform."
-        }
+        "example": [
+          {
+            "de": "Die Regierung setzte die Reform schnell um.",
+            "en": "The government quickly implemented the reform.",
+            "m": "implement"
+          },
+          {
+            "de": "Die Pflanze setzt Sonnenlicht in Energie um.",
+            "en": "The plant converts sunlight into energy.",
+            "m": "convert"
+          }
+        ]
       },
       {
         "prefix": "ab",
         "word": "absetzen",
         "gloss": "to drop off; to depose; to deduct",
-        "example": {
-          "de": "Er hat seine Tochter an der Schule abgesetzt.",
-          "en": "He dropped his daughter off at school."
-        }
+        "example": [
+          {
+            "de": "Er hat seine Tochter an der Schule abgesetzt.",
+            "en": "He dropped his daughter off at school.",
+            "m": "drop off"
+          },
+          {
+            "de": "Das Parlament hat den Präsidenten abgesetzt.",
+            "en": "Parliament deposed the president.",
+            "m": "depose"
+          },
+          {
+            "de": "Sie setzt die Fahrtkosten von der Steuer ab.",
+            "en": "She deducts the travel costs from her taxes.",
+            "m": "deduct"
+          }
+        ]
       },
       {
         "prefix": "fort",
@@ -673,19 +834,35 @@ window.VERB_FAMILIES = [
         "prefix": "aus",
         "word": "ausziehen",
         "gloss": "to take off (clothes); to move out",
-        "example": {
-          "de": "Er zog seine nassen Schuhe aus.",
-          "en": "He took off his wet shoes."
-        }
+        "example": [
+          {
+            "de": "Er zog seine nassen Schuhe aus.",
+            "en": "He took off his wet shoes.",
+            "m": "take off (clothes)"
+          },
+          {
+            "de": "Unsere Nachbarn ziehen Ende des Monats aus.",
+            "en": "Our neighbors are moving out at the end of the month.",
+            "m": "move out"
+          }
+        ]
       },
       {
         "prefix": "um",
         "word": "umziehen",
         "gloss": "to move house, relocate; (sich umziehen) to change clothes",
-        "example": {
-          "de": "Wir sind letzten Sommer nach Hamburg umgezogen.",
-          "en": "We moved to Hamburg last summer."
-        }
+        "example": [
+          {
+            "de": "Wir sind letzten Sommer nach Hamburg umgezogen.",
+            "en": "We moved to Hamburg last summer.",
+            "m": "move house, relocate"
+          },
+          {
+            "de": "Sie hat sich nach dem Training umgezogen.",
+            "en": "She changed her clothes after the workout.",
+            "m": "change clothes (sich umziehen)"
+          }
+        ]
       },
       {
         "prefix": "vor",
@@ -700,10 +877,23 @@ window.VERB_FAMILIES = [
         "prefix": "ein",
         "word": "einziehen",
         "gloss": "to move in; to draft (military); to retract",
-        "example": {
-          "de": "Die neuen Nachbarn zogen letzte Woche ein.",
-          "en": "The new neighbors moved in last week."
-        }
+        "example": [
+          {
+            "de": "Die neuen Nachbarn zogen letzte Woche ein.",
+            "en": "The new neighbors moved in last week.",
+            "m": "move in"
+          },
+          {
+            "de": "Er wurde mit zwanzig zum Militär eingezogen.",
+            "en": "He was drafted into the military at twenty.",
+            "m": "draft (military)"
+          },
+          {
+            "de": "Die Katze zieht ihre Krallen ein.",
+            "en": "The cat retracts its claws.",
+            "m": "retract"
+          }
+        ]
       },
       {
         "prefix": "weg",
@@ -751,10 +941,18 @@ window.VERB_FAMILIES = [
         "prefix": "aus",
         "word": "aussprechen",
         "gloss": "to pronounce; to express",
-        "example": {
-          "de": "Viele Deutsche sprechen dieses Wort falsch aus.",
-          "en": "Many Germans pronounce this word incorrectly."
-        }
+        "example": [
+          {
+            "de": "Viele Deutsche sprechen dieses Wort falsch aus.",
+            "en": "Many Germans pronounce this word incorrectly.",
+            "m": "pronounce"
+          },
+          {
+            "de": "Er sprach ihr sein Beileid aus.",
+            "en": "He expressed his condolences to her.",
+            "m": "express"
+          }
+        ]
       },
       {
         "prefix": "an",
@@ -793,19 +991,40 @@ window.VERB_FAMILIES = [
         "prefix": "er",
         "word": "erhalten",
         "gloss": "to receive, preserve",
-        "example": {
-          "de": "Er erhielt gestern einen wichtigen Brief.",
-          "en": "He received an important letter yesterday."
-        }
+        "example": [
+          {
+            "de": "Er erhielt gestern einen wichtigen Brief.",
+            "en": "He received an important letter yesterday.",
+            "m": "receive"
+          },
+          {
+            "de": "Der Verein erhält die alte Mühle seit Jahren.",
+            "en": "The association has been preserving the old mill for years.",
+            "m": "preserve"
+          }
+        ]
       },
       {
         "prefix": "unter",
         "word": "unterhalten",
         "gloss": "to entertain; to maintain; (sich unterhalten) to talk, chat, converse",
-        "example": {
-          "de": "Der Clown hat die ganze Familie sehr gut unterhalten.",
-          "en": "The clown entertained the whole family very well."
-        }
+        "example": [
+          {
+            "de": "Der Clown hat die ganze Familie sehr gut unterhalten.",
+            "en": "The clown entertained the whole family very well.",
+            "m": "entertain"
+          },
+          {
+            "de": "Die Stadt unterhält mehrere Schwimmbäder.",
+            "en": "The city maintains several swimming pools.",
+            "m": "maintain"
+          },
+          {
+            "de": "Wir haben uns lange über das Wetter unterhalten.",
+            "en": "We chatted for a long time about the weather.",
+            "m": "talk, chat, converse (sich unterhalten)"
+          }
+        ]
       },
       {
         "prefix": "an",
@@ -829,10 +1048,18 @@ window.VERB_FAMILIES = [
         "prefix": "fest",
         "word": "festhalten",
         "gloss": "to hold onto; to record",
-        "example": {
-          "de": "Das Kind hat sich an der Hand der Mutter festgehalten.",
-          "en": "The child held onto its mother's hand."
-        }
+        "example": [
+          {
+            "de": "Das Kind hat sich an der Hand der Mutter festgehalten.",
+            "en": "The child held onto its mother's hand.",
+            "m": "hold onto"
+          },
+          {
+            "de": "Er hat die Ergebnisse im Protokoll festgehalten.",
+            "en": "He recorded the results in the minutes.",
+            "m": "record"
+          }
+        ]
       }
     ]
   },
@@ -913,10 +1140,18 @@ window.VERB_FAMILIES = [
         "prefix": "auf",
         "word": "aufgeben",
         "gloss": "to give up; to mail (a letter)",
-        "example": {
-          "de": "Er gibt seinen Job nächsten Monat auf.",
-          "en": "He is giving up his job next month."
-        }
+        "example": [
+          {
+            "de": "Er gibt seinen Job nächsten Monat auf.",
+            "en": "He is giving up his job next month.",
+            "m": "give up"
+          },
+          {
+            "de": "Ich habe den Brief heute Morgen bei der Post aufgegeben.",
+            "en": "I mailed the letter at the post office this morning.",
+            "m": "mail (a letter)"
+          }
+        ]
       },
       {
         "prefix": "aus",
@@ -940,19 +1175,35 @@ window.VERB_FAMILIES = [
         "prefix": "ver",
         "word": "vergeben",
         "gloss": "to forgive; to award (a contract)",
-        "example": {
-          "de": "Sie vergibt ihm seinen Fehler sofort.",
-          "en": "She forgives him for his mistake right away."
-        }
+        "example": [
+          {
+            "de": "Sie vergibt ihm seinen Fehler sofort.",
+            "en": "She forgives him for his mistake right away.",
+            "m": "forgive"
+          },
+          {
+            "de": "Die Stadt vergab den Auftrag an eine kleine Baufirma.",
+            "en": "The city awarded the contract to a small construction company.",
+            "m": "award (a contract)"
+          }
+        ]
       },
       {
         "prefix": "an",
         "word": "angeben",
         "gloss": "to state, indicate; to show off",
-        "example": {
-          "de": "Er gab seine Adresse auf dem Formular an.",
-          "en": "He stated his address on the form."
-        }
+        "example": [
+          {
+            "de": "Er gab seine Adresse auf dem Formular an.",
+            "en": "He stated his address on the form.",
+            "m": "state, indicate"
+          },
+          {
+            "de": "Er gibt vor allen Leuten mit seinem neuen Auto an.",
+            "en": "He shows off his new car in front of everyone.",
+            "m": "show off"
+          }
+        ]
       }
     ]
   },
@@ -973,10 +1224,18 @@ window.VERB_FAMILIES = [
         "prefix": "ein",
         "word": "einfallen",
         "gloss": "to occur to (mind); to invade",
-        "example": {
-          "de": "Mir fällt sein Name gerade nicht ein.",
-          "en": "His name doesn't come to mind right now."
-        }
+        "example": [
+          {
+            "de": "Mir fällt sein Name gerade nicht ein.",
+            "en": "His name doesn't come to mind right now.",
+            "m": "occur to (mind)"
+          },
+          {
+            "de": "Die Soldaten fielen im Herbst in das Nachbarland ein.",
+            "en": "The soldiers invaded the neighboring country in the fall.",
+            "m": "invade"
+          }
+        ]
       },
       {
         "prefix": "ge",
@@ -991,10 +1250,23 @@ window.VERB_FAMILIES = [
         "prefix": "ver",
         "word": "verfallen",
         "gloss": "to expire; to decay; to become addicted",
-        "example": {
-          "de": "Der Gutschein ist letzte Woche verfallen.",
-          "en": "The voucher expired last week."
-        }
+        "example": [
+          {
+            "de": "Der Gutschein ist letzte Woche verfallen.",
+            "en": "The voucher expired last week.",
+            "m": "expire"
+          },
+          {
+            "de": "Das alte Haus verfällt, weil niemand darin wohnt.",
+            "en": "The old house is decaying because nobody lives in it.",
+            "m": "decay"
+          },
+          {
+            "de": "Nach dem Streit ist er dem Alkohol verfallen.",
+            "en": "After the argument he became addicted to alcohol.",
+            "m": "become addicted"
+          }
+        ]
       },
       {
         "prefix": "über",
@@ -1102,19 +1374,35 @@ window.VERB_FAMILIES = [
         "prefix": "auf",
         "word": "aufschlagen",
         "gloss": "to open (a book); to hit, impact",
-        "example": {
-          "de": "Sie schlägt das Buch auf Seite zehn auf.",
-          "en": "She opens the book to page ten."
-        }
+        "example": [
+          {
+            "de": "Sie schlägt das Buch auf Seite zehn auf.",
+            "en": "She opens the book to page ten.",
+            "m": "open (a book)"
+          },
+          {
+            "de": "Der Ball schlug hart auf dem Boden auf.",
+            "en": "The ball hit the ground hard.",
+            "m": "hit, impact"
+          }
+        ]
       },
       {
         "prefix": "ab",
         "word": "abschlagen",
         "gloss": "to knock off; to refuse (formal)",
-        "example": {
-          "de": "Der Sturm hat einen Ast vom Baum abgeschlagen.",
-          "en": "The storm knocked a branch off the tree."
-        }
+        "example": [
+          {
+            "de": "Der Sturm hat einen Ast vom Baum abgeschlagen.",
+            "en": "The storm knocked a branch off the tree.",
+            "m": "knock off"
+          },
+          {
+            "de": "Der Chef hat meine Bitte um mehr Urlaub abgeschlagen.",
+            "en": "The boss refused my request for more vacation.",
+            "m": "refuse (formal)"
+          }
+        ]
       }
     ]
   },
@@ -1126,10 +1414,18 @@ window.VERB_FAMILIES = [
         "prefix": "ab",
         "word": "abschließen",
         "gloss": "to complete; to lock",
-        "example": {
-          "de": "Sie schließt ihr Studium nächstes Jahr ab.",
-          "en": "She will complete her degree next year."
-        }
+        "example": [
+          {
+            "de": "Sie schließt ihr Studium nächstes Jahr ab.",
+            "en": "She will complete her degree next year.",
+            "m": "complete"
+          },
+          {
+            "de": "Er schließt abends immer die Haustür ab.",
+            "en": "He always locks the front door in the evening.",
+            "m": "lock"
+          }
+        ]
       },
       {
         "prefix": "aus",
@@ -1144,10 +1440,18 @@ window.VERB_FAMILIES = [
         "prefix": "ein",
         "word": "einschließen",
         "gloss": "to include, lock in",
-        "example": {
-          "de": "Der Preis schloss das Frühstück ein.",
-          "en": "The price included breakfast."
-        }
+        "example": [
+          {
+            "de": "Der Preis schloss das Frühstück ein.",
+            "en": "The price included breakfast.",
+            "m": "include"
+          },
+          {
+            "de": "Der Wärter schloss die Gefangenen in der Zelle ein.",
+            "en": "The guard locked the prisoners in the cell.",
+            "m": "lock in"
+          }
+        ]
       },
       {
         "prefix": "be",
@@ -1228,10 +1532,18 @@ window.VERB_FAMILIES = [
         "prefix": "ab",
         "word": "ablaufen",
         "gloss": "to expire; to proceed, unfold",
-        "example": {
-          "de": "Mein Reisepass läuft nächsten Monat ab.",
-          "en": "My passport expires next month."
-        }
+        "example": [
+          {
+            "de": "Mein Reisepass läuft nächsten Monat ab.",
+            "en": "My passport expires next month.",
+            "m": "expire"
+          },
+          {
+            "de": "Die Feier ist ohne Probleme abgelaufen.",
+            "en": "The party went off without any problems.",
+            "m": "proceed, unfold"
+          }
+        ]
       },
       {
         "prefix": "ver",
@@ -1264,10 +1576,18 @@ window.VERB_FAMILIES = [
         "prefix": "ein",
         "word": "einlaufen",
         "gloss": "to shrink (in the wash); to arrive, enter port (formal)",
-        "example": {
-          "de": "Der Pullover lief in der Wäsche ein.",
-          "en": "The sweater shrank in the wash."
-        }
+        "example": [
+          {
+            "de": "Der Pullover lief in der Wäsche ein.",
+            "en": "The sweater shrank in the wash.",
+            "m": "shrink (in the wash)"
+          },
+          {
+            "de": "Das Schiff lief am Morgen in den Hafen ein.",
+            "en": "The ship entered the harbor in the morning.",
+            "m": "arrive, enter port (formal)"
+          }
+        ]
       }
     ]
   },
@@ -1372,10 +1692,18 @@ window.VERB_FAMILIES = [
         "prefix": "ein",
         "word": "einholen",
         "gloss": "to catch up with; to obtain (permission)",
-        "example": {
-          "de": "Der Läufer holte die anderen schnell ein.",
-          "en": "The runner quickly caught up with the others."
-        }
+        "example": [
+          {
+            "de": "Der Läufer holte die anderen schnell ein.",
+            "en": "The runner quickly caught up with the others.",
+            "m": "catch up with"
+          },
+          {
+            "de": "Wir müssen zuerst eine Genehmigung bei der Stadt einholen.",
+            "en": "We first have to obtain a permit from the city.",
+            "m": "obtain (permission)"
+          }
+        ]
       },
       {
         "prefix": "er",
@@ -1405,10 +1733,18 @@ window.VERB_FAMILIES = [
         "prefix": "an",
         "word": "anführen",
         "gloss": "to lead, head; to cite",
-        "example": {
-          "de": "Der Kapitän führte die Mannschaft aufs Feld an.",
-          "en": "The captain led the team onto the field."
-        }
+        "example": [
+          {
+            "de": "Der Kapitän führte die Mannschaft aufs Feld an.",
+            "en": "The captain led the team onto the field.",
+            "m": "lead, head"
+          },
+          {
+            "de": "Er führte mehrere Beispiele für seine Meinung an.",
+            "en": "He cited several examples for his opinion.",
+            "m": "cite"
+          }
+        ]
       },
       {
         "prefix": "auf",
@@ -1474,10 +1810,18 @@ window.VERB_FAMILIES = [
         "prefix": "an",
         "word": "andrehen",
         "gloss": "to turn on; to fob off (something on someone)",
-        "example": {
-          "de": "Er dreht am Morgen das Radio an.",
-          "en": "He turns on the radio in the morning."
-        }
+        "example": [
+          {
+            "de": "Er dreht am Morgen das Radio an.",
+            "en": "He turns on the radio in the morning.",
+            "m": "turn on"
+          },
+          {
+            "de": "Der Verkäufer hat mir ein altes Handy angedreht.",
+            "en": "The salesman fobbed an old phone off on me.",
+            "m": "fob off (something on someone)"
+          }
+        ]
       },
       {
         "prefix": "zu",
@@ -1516,19 +1860,35 @@ window.VERB_FAMILIES = [
         "prefix": "unter",
         "word": "unterrichten",
         "gloss": "to teach; to inform",
-        "example": {
-          "de": "Sie hat zehn Jahre lang Mathematik unterrichtet.",
-          "en": "She has taught mathematics for ten years."
-        }
+        "example": [
+          {
+            "de": "Sie hat zehn Jahre lang Mathematik unterrichtet.",
+            "en": "She has taught mathematics for ten years.",
+            "m": "teach"
+          },
+          {
+            "de": "Der Direktor hat die Eltern über den Unfall unterrichtet.",
+            "en": "The principal informed the parents about the accident.",
+            "m": "inform"
+          }
+        ]
       },
       {
         "prefix": "aus",
         "word": "ausrichten",
         "gloss": "to align; to convey (a message)",
-        "example": {
-          "de": "Der Arbeiter richtete das Regal an der Wand aus.",
-          "en": "The worker aligned the shelf with the wall."
-        }
+        "example": [
+          {
+            "de": "Der Arbeiter richtete das Regal an der Wand aus.",
+            "en": "The worker aligned the shelf with the wall.",
+            "m": "align"
+          },
+          {
+            "de": "Ich richte ihm deine Nachricht gerne aus.",
+            "en": "I'll gladly pass your message on to him.",
+            "m": "convey (a message)"
+          }
+        ]
       },
       {
         "prefix": "ver",
@@ -1609,19 +1969,35 @@ window.VERB_FAMILIES = [
         "prefix": "ver",
         "word": "verbinden",
         "gloss": "to connect; to bandage",
-        "example": {
-          "de": "Diese Brücke verbindet die beiden Stadtteile.",
-          "en": "This bridge connects the two districts."
-        }
+        "example": [
+          {
+            "de": "Diese Brücke verbindet die beiden Stadtteile.",
+            "en": "This bridge connects the two districts.",
+            "m": "connect"
+          },
+          {
+            "de": "Die Krankenschwester verband die Wunde am Arm.",
+            "en": "The nurse bandaged the wound on the arm.",
+            "m": "bandage"
+          }
+        ]
       },
       {
         "prefix": "ent",
         "word": "entbinden",
         "gloss": "to relieve (of duty); to give birth (formal)",
-        "example": {
-          "de": "Der Chef entband ihn von seinen Pflichten.",
-          "en": "The boss relieved him of his duties."
-        }
+        "example": [
+          {
+            "de": "Der Chef entband ihn von seinen Pflichten.",
+            "en": "The boss relieved him of his duties.",
+            "m": "relieve (of duty)"
+          },
+          {
+            "de": "Sie hat gestern im Krankenhaus entbunden.",
+            "en": "She gave birth in the hospital yesterday.",
+            "m": "give birth (formal)"
+          }
+        ]
       },
       {
         "prefix": "ein",
@@ -1735,10 +2111,18 @@ window.VERB_FAMILIES = [
         "prefix": "be",
         "word": "befinden (sich)",
         "gloss": "to be located; to consider",
-        "example": {
-          "de": "Das Museum befindet sich im Stadtzentrum.",
-          "en": "The museum is located in the city center."
-        }
+        "example": [
+          {
+            "de": "Das Museum befindet sich im Stadtzentrum.",
+            "en": "The museum is located in the city center.",
+            "m": "to be located"
+          },
+          {
+            "de": "Der Richter befand den Angeklagten für schuldig.",
+            "en": "The judge found the defendant guilty.",
+            "m": "to consider, deem"
+          }
+        ]
       },
       {
         "prefix": "heraus",
@@ -1876,19 +2260,35 @@ window.VERB_FAMILIES = [
         "prefix": "be",
         "word": "betragen (sich)",
         "gloss": "to behave; to amount to",
-        "example": {
-          "de": "Die Kinder haben sich im Restaurant sehr gut betragen.",
-          "en": "The children behaved very well in the restaurant."
-        }
+        "example": [
+          {
+            "de": "Die Kinder haben sich im Restaurant sehr gut betragen.",
+            "en": "The children behaved very well in the restaurant.",
+            "m": "to behave"
+          },
+          {
+            "de": "Die Rechnung beträgt insgesamt zweihundert Euro.",
+            "en": "The bill amounts to two hundred euros in total.",
+            "m": "to amount to"
+          }
+        ]
       },
       {
         "prefix": "ver",
         "word": "vertragen (sich)",
         "gloss": "to get along; to tolerate",
-        "example": {
-          "de": "Die Geschwister vertragen sich meistens gut.",
-          "en": "The siblings usually get along well."
-        }
+        "example": [
+          {
+            "de": "Die Geschwister vertragen sich meistens gut.",
+            "en": "The siblings usually get along well.",
+            "m": "to get along"
+          },
+          {
+            "de": "Ich vertrage keine Milch.",
+            "en": "I can't tolerate milk.",
+            "m": "to tolerate"
+          }
+        ]
       },
       {
         "prefix": "über",
@@ -1903,10 +2303,18 @@ window.VERB_FAMILIES = [
         "prefix": "aus",
         "word": "austragen",
         "gloss": "to deliver (newspapers); to hold (an event)",
-        "example": {
-          "de": "Er hat als Junge Zeitungen ausgetragen.",
-          "en": "As a boy, he delivered newspapers."
-        }
+        "example": [
+          {
+            "de": "Er hat als Junge Zeitungen ausgetragen.",
+            "en": "As a boy, he delivered newspapers.",
+            "m": "to deliver (newspapers)"
+          },
+          {
+            "de": "Der Verein trägt das Finale in seinem Stadion aus.",
+            "en": "The club is holding the final in its stadium.",
+            "m": "to hold (an event)"
+          }
+        ]
       },
       {
         "prefix": "bei",
@@ -1945,10 +2353,18 @@ window.VERB_FAMILIES = [
         "prefix": "ver",
         "word": "vertreiben",
         "gloss": "to drive away; to distribute",
-        "example": {
-          "de": "Die Soldaten vertrieben die Feinde aus der Stadt.",
-          "en": "The soldiers drove the enemies out of the city."
-        }
+        "example": [
+          {
+            "de": "Die Soldaten vertrieben die Feinde aus der Stadt.",
+            "en": "The soldiers drove the enemies out of the city.",
+            "m": "to drive away"
+          },
+          {
+            "de": "Die Firma vertreibt ihre Produkte in ganz Europa.",
+            "en": "The company distributes its products all over Europe.",
+            "m": "to distribute (sell goods)"
+          }
+        ]
       },
       {
         "prefix": "auf",
@@ -2215,10 +2631,18 @@ window.VERB_FAMILIES = [
         "prefix": "ab",
         "word": "abschreiben",
         "gloss": "to copy, plagiarize; to write off",
-        "example": {
-          "de": "Der Schüler hat die Lösung von seinem Nachbarn abgeschrieben.",
-          "en": "The student copied the answer from his neighbor."
-        }
+        "example": [
+          {
+            "de": "Der Schüler hat die Lösung von seinem Nachbarn abgeschrieben.",
+            "en": "The student copied the answer from his neighbor.",
+            "m": "to copy, plagiarize"
+          },
+          {
+            "de": "Die Firma hat die alten Computer abgeschrieben.",
+            "en": "The company wrote off the old computers.",
+            "m": "to write off"
+          }
+        ]
       },
       {
         "prefix": "vor",
@@ -2257,10 +2681,18 @@ window.VERB_FAMILIES = [
         "prefix": "ver",
         "word": "verlesen",
         "gloss": "to read out; to misread (sich verlesen)",
-        "example": {
-          "de": "Der Direktor hat die Namen der Preisträger verlesen.",
-          "en": "The principal read out the names of the award winners."
-        }
+        "example": [
+          {
+            "de": "Der Direktor hat die Namen der Preisträger verlesen.",
+            "en": "The principal read out the names of the award winners.",
+            "m": "to read out"
+          },
+          {
+            "de": "Ich habe mich bei der Telefonnummer verlesen.",
+            "en": "I misread the phone number.",
+            "m": "to misread (sich verlesen)"
+          }
+        ]
       },
       {
         "prefix": "ab",
@@ -2347,10 +2779,23 @@ window.VERB_FAMILIES = [
         "prefix": "an",
         "word": "anstecken",
         "gloss": "to infect; to light (a cigarette); to pin on",
-        "example": {
-          "de": "Er steckte die ganze Familie mit seiner Erkältung an.",
-          "en": "He infected the whole family with his cold."
-        }
+        "example": [
+          {
+            "de": "Er steckte die ganze Familie mit seiner Erkältung an.",
+            "en": "He infected the whole family with his cold.",
+            "m": "to infect"
+          },
+          {
+            "de": "Er steckte sich nach dem Essen eine Zigarette an.",
+            "en": "After the meal, he lit a cigarette.",
+            "m": "to light (a cigarette)"
+          },
+          {
+            "de": "Sie steckte sich eine silberne Brosche an.",
+            "en": "She pinned on a silver brooch.",
+            "m": "to pin on"
+          }
+        ]
       },
       {
         "prefix": "fest",
@@ -2365,10 +2810,18 @@ window.VERB_FAMILIES = [
         "prefix": "auf",
         "word": "aufstecken",
         "gloss": "to give up (colloquial); to pin up",
-        "example": {
-          "de": "Nach drei Versuchen hat sie endlich aufgesteckt.",
-          "en": "After three attempts, she finally gave up."
-        }
+        "example": [
+          {
+            "de": "Nach drei Versuchen hat sie endlich aufgesteckt.",
+            "en": "After three attempts, she finally gave up.",
+            "m": "to give up (colloquial)"
+          },
+          {
+            "de": "Sie steckte ihre langen Haare mit einer Spange auf.",
+            "en": "She pinned up her long hair with a clip.",
+            "m": "to pin up"
+          }
+        ]
       },
       {
         "prefix": "ver",
@@ -2389,10 +2842,18 @@ window.VERB_FAMILIES = [
         "prefix": "an",
         "word": "anstellen",
         "gloss": "to employ, hire; (sich anstellen) to queue",
-        "example": {
-          "de": "Die Firma hat zwei neue Programmierer angestellt.",
-          "en": "The company hired two new programmers."
-        }
+        "example": [
+          {
+            "de": "Die Firma hat zwei neue Programmierer angestellt.",
+            "en": "The company hired two new programmers.",
+            "m": "to employ, hire"
+          },
+          {
+            "de": "Die Leute stellen sich vor dem Kino an.",
+            "en": "The people queue up in front of the cinema.",
+            "m": "to queue (sich anstellen)"
+          }
+        ]
       },
       {
         "prefix": "be",
@@ -2407,10 +2868,18 @@ window.VERB_FAMILIES = [
         "prefix": "vor",
         "word": "vorstellen",
         "gloss": "to introduce; to imagine",
-        "example": {
-          "de": "Er stellte seine neue Freundin den Eltern vor.",
-          "en": "He introduced his new girlfriend to his parents."
-        }
+        "example": [
+          {
+            "de": "Er stellte seine neue Freundin den Eltern vor.",
+            "en": "He introduced his new girlfriend to his parents.",
+            "m": "to introduce"
+          },
+          {
+            "de": "Ich kann mir ein Leben ohne Handy kaum vorstellen.",
+            "en": "I can hardly imagine a life without a phone.",
+            "m": "to imagine"
+          }
+        ]
       },
       {
         "prefix": "her",
@@ -2449,37 +2918,74 @@ window.VERB_FAMILIES = [
         "prefix": "an",
         "word": "anlegen",
         "gloss": "to invest; to lay out (a garden)",
-        "example": {
-          "de": "Er legt sein Erspartes in Aktien an.",
-          "en": "He invests his savings in stocks."
-        }
+        "example": [
+          {
+            "de": "Er legt sein Erspartes in Aktien an.",
+            "en": "He invests his savings in stocks.",
+            "m": "to invest"
+          },
+          {
+            "de": "Im Frühling legen wir einen neuen Garten an.",
+            "en": "In spring, we are laying out a new garden.",
+            "m": "to lay out (a garden)"
+          }
+        ]
       },
       {
         "prefix": "auf",
         "word": "auflegen",
         "gloss": "to hang up (the phone); to publish (an edition)",
-        "example": {
-          "de": "Sie legte wütend den Hörer auf.",
-          "en": "She hung up the phone angrily."
-        }
+        "example": [
+          {
+            "de": "Sie legte wütend den Hörer auf.",
+            "en": "She hung up the phone angrily.",
+            "m": "to hang up (the phone)"
+          },
+          {
+            "de": "Der Verlag legt den Roman im Herbst neu auf.",
+            "en": "The publisher is reissuing the novel in the fall.",
+            "m": "to publish (an edition)"
+          }
+        ]
       },
       {
         "prefix": "be",
         "word": "belegen",
         "gloss": "to prove, document; to occupy (a seat)",
-        "example": {
-          "de": "Die Zahlen belegen den positiven Trend deutlich.",
-          "en": "The figures clearly document the positive trend."
-        }
+        "example": [
+          {
+            "de": "Die Zahlen belegen den positiven Trend deutlich.",
+            "en": "The figures clearly document the positive trend.",
+            "m": "to prove, document"
+          },
+          {
+            "de": "Die Touristen haben alle Plätze im vorderen Wagen belegt.",
+            "en": "The tourists occupied all the seats in the front car.",
+            "m": "to occupy (a seat)"
+          }
+        ]
       },
       {
         "prefix": "ver",
         "word": "verlegen",
         "gloss": "to postpone; to publish; to mislay",
-        "example": {
-          "de": "Wir haben das Konzert wegen des Wetters verlegt.",
-          "en": "We postponed the concert because of the weather."
-        }
+        "example": [
+          {
+            "de": "Wir haben das Konzert wegen des Wetters verlegt.",
+            "en": "We postponed the concert because of the weather.",
+            "m": "to postpone"
+          },
+          {
+            "de": "Der Verlag verlegt vor allem Kinderbücher.",
+            "en": "The publishing house mainly publishes children's books.",
+            "m": "to publish"
+          },
+          {
+            "de": "Ich habe meine Brille schon wieder verlegt.",
+            "en": "I have mislaid my glasses again.",
+            "m": "to mislay"
+          }
+        ]
       },
       {
         "prefix": "über",
@@ -2527,10 +3033,18 @@ window.VERB_FAMILIES = [
         "prefix": "ver",
         "word": "verrechnen (sich)",
         "gloss": "to miscalculate; to offset",
-        "example": {
-          "de": "Ich habe mich beim Addieren verrechnet.",
-          "en": "I miscalculated while adding up."
-        }
+        "example": [
+          {
+            "de": "Ich habe mich beim Addieren verrechnet.",
+            "en": "I miscalculated while adding up.",
+            "m": "to miscalculate"
+          },
+          {
+            "de": "Die Bank verrechnet die Gebühren mit dem Guthaben.",
+            "en": "The bank offsets the fees against the credit balance.",
+            "m": "to offset (settle against)"
+          }
+        ]
       }
     ]
   },

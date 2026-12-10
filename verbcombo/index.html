@@ -481,6 +481,22 @@
     }
     return arr;
   }
+  // one example per meaning (examples tagged "m"), then fill up to n as before
+  function perMeaning(list, n){
+    var groups = {}, order = [];
+    list.forEach(function(x){
+      if(typeof x.m !== "string") return;
+      if(!groups.hasOwnProperty(x.m)){ groups[x.m] = []; order.push(x.m); } groups[x.m].push(x);
+    });
+    var picked = order.map(function(k){ var g = groups[k]; return g[Math.floor(Math.random()*g.length)]; });
+    var rest = shuffle(list.filter(function(x){ return picked.indexOf(x) < 0; }));
+    return picked.concat(rest).slice(0, Math.max(n, picked.length));
+  }
+  function meaningCount(list){
+    var seen = {}, n = 0;
+    list.forEach(function(x){ if(x && typeof x.m === "string" && !seen.hasOwnProperty(x.m)){ seen[x.m] = 1; n++; } });
+    return n;
+  }
   function pick(a){ return a[Math.floor(Math.random()*a.length)]; }
   function el(tag, cls, text){
     var n = document.createElement(tag);
@@ -824,7 +840,7 @@
       item: item, phase: 1, fresh: 0,
       v: { opts: buildOptions(item.verb, item.vAlt, item.vdecoys), picked: null, status: null, viaAlt: false },
       p: { opts: buildOptions(item.plain, item.pAlt, item.pdecoys), picked: null, status: null, viaAlt: false },
-      exV: shuffle(item.ex).slice(0, 2),
+      exV: meaningCount(item.ex) >= 2 ? perMeaning(item.ex, 2) : shuffle(item.ex).slice(0, 2),
       exP: shuffle(item.exPlain).slice(0, 1)
     };
     // decided once per card, so the options do not change shape between step 1 and step 2

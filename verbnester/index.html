@@ -454,19 +454,20 @@
           reveal.innerHTML = "Richtig: <strong>" + row.prefix + "-" + f.stem + "</strong>";
           rowEl.appendChild(reveal);
         }
-        if(row.example){
+        var exs = Array.isArray(row.example) ? row.example : (row.example ? [row.example] : []);
+        exs.forEach(function(x){
           var ex = document.createElement("div");
           ex.className = "p-example";
           var exDe = document.createElement("div");
           exDe.className = "p-example-de";
-          exDe.textContent = row.example.de;
+          exDe.textContent = x.de;
           var exEn = document.createElement("div");
           exEn.className = "p-example-en";
-          exEn.textContent = row.example.en;
+          exEn.textContent = x.en;
           ex.appendChild(exDe);
           ex.appendChild(exEn);
           rowEl.appendChild(ex);
-        }
+        });
       } else if(!placedId){
         rowEl.classList.toggle("is-missing", !!round._showMissing);
       }

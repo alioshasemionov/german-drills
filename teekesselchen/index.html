@@ -1095,7 +1095,7 @@
       if(ex && ex.other){
         var wrap = el("div");
         wrap.appendChild(el("p", "block-label", "Noch ein Beispiel"));
-        wrap.appendChild(filledExample(ex.other));
+        (ex.others || [ex.other]).forEach(function(o){ wrap.appendChild(filledExample(o)); });
         els.reveal.appendChild(wrap);
       }
     } else if(tip){
@@ -1136,6 +1136,19 @@
   function buildExtra(card){
     var set = card.set;
     if(card.mode === "A"){
+      var same = set.items.filter(function(it){ return it !== card.item && it.ans === card.item.ans
+        && typeof it.m === "string" && typeof card.item.m === "string" && it.m !== card.item.m; });
+      if(same.length){
+        // one item for each other meaning of the tested word (data order)
+        var picks = [], seenM = {};
+        same.forEach(function(it){
+          if(seenM.hasOwnProperty(it.m)) return;
+          seenM[it.m] = 1;
+          var pool = same.filter(function(x){ return x.m === it.m; });
+          picks.push(pool[Math.floor(Math.random()*pool.length)]);
+        });
+        return {other: picks[0], others: picks};
+      }
       var others = set.items.filter(function(it){ return it !== card.item; });
       return {other: others.length ? others[Math.floor(Math.random()*others.length)] : null};
     }

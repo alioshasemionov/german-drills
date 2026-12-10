@@ -540,6 +540,11 @@
     }
     return arr;
   }
+  function meaningCount(list){
+    var seen = {}, n = 0;
+    list.forEach(function(x){ if(x && typeof x.m === "string" && !seen.hasOwnProperty(x.m)){ seen[x.m] = 1; n++; } });
+    return n;
+  }
   function el(tag, cls, text){
     var e = document.createElement(tag);
     if(cls) e.className = cls;
@@ -709,6 +714,16 @@
   }
   function newSession(items, isRetry){
     var queue = items.map(function(it){
+      if(meaningCount(it.ex) >= 2){
+        var exm = [], m0 = it.ex[0].m, done = {}; done[m0] = 1;
+        it.ex.forEach(function(x, i){
+          if(i === 0 || done.hasOwnProperty(x.m)) return;
+          done[x.m] = 1;
+          var idx = []; it.ex.forEach(function(y, j){ if(j > 0 && y.m === x.m) idx.push(j); });
+          exm.push(idx[Math.floor(Math.random()*idx.length)]);
+        });
+        return {item: it, opts: buildOptions(it), ex2: exm[0], exm: exm, picked: null, result: null};
+      }
       var ex2 = it.ex.length > 1 ? 1 + Math.floor(Math.random() * (it.ex.length - 1)) : -1;
       return {item: it, opts: buildOptions(it), ex2: ex2, picked: null, result: null};
     });
@@ -877,15 +892,15 @@
       }
       els.reveal.appendChild(dl);
     }
-    if(card.ex2 >= 0){
-      var ex = it.ex[card.ex2];
+    (card.exm || (card.ex2 >= 0 ? [card.ex2] : [])).forEach(function(xi){
+      var ex = it.ex[xi];
       var box = el("div", "sentence alt-ex");
       var de = el("div", "s-de");
       fillSentence(de, ex.de, true, it);
       box.appendChild(de);
       if(tr && ex.en){ var en = el("div", "s-en", ex.en); en.lang = "en"; box.appendChild(en); }
       els.reveal.appendChild(box);
-    }
+    });
     if(it.alt && it.alt.length){
       var al = el("p", "alt-line", "Auch richtig: ");
       al.appendChild(el("b", null, it.alt.join(" · ")));
