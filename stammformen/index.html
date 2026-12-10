@@ -4,7 +4,10 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Stammformen</title>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:ital,wght@0,500;0,600;0,700;1,500&family=Work+Sans:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600;700&display=swap">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:ital,wght@0,500;0,600;0,700;1,500&family=Work+Sans:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600;700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:ital,wght@0,500;0,600;0,700;1,500&family=Work+Sans:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600;700&display=swap"></noscript>
 <style>
   :root{
     --paper:#eef1ec;
@@ -15,6 +18,7 @@
     --grid-line:rgba(27,36,48,.05);
     --royal:#1e4c9a;
     --royal-soft:#e3ebf9;
+    --on-royal:#ffffff;
     --gold:#9c7318;
     --good:#276b3d;
     --good-soft:#e1f2e5;
@@ -33,6 +37,7 @@
       --grid-line:rgba(233,237,232,.055);
       --royal:#82a9ea;
       --royal-soft:#1f2f4d;
+      --on-royal:#131820;
       --gold:#e0b84d;
       --good:#71cd8f;
       --good-soft:#1b3324;
@@ -51,6 +56,7 @@
     --grid-line:rgba(233,237,232,.055);
     --royal:#82a9ea;
     --royal-soft:#1f2f4d;
+    --on-royal:#131820;
     --gold:#e0b84d;
     --good:#71cd8f;
     --good-soft:#1b3324;
@@ -61,6 +67,7 @@
   }
 
   *{box-sizing:border-box;}
+  [hidden]{display:none !important;}
   body{
     margin:0;
     background-color:var(--paper);
@@ -171,7 +178,7 @@
   .card-actions{display:flex;justify-content:center;gap:10px;flex-wrap:wrap;}
   .btn{
     font:inherit;font-weight:600;padding:12px 28px;border-radius:999px;border:1px solid var(--royal);
-    background:var(--royal);color:#fff;cursor:pointer;transition:transform .12s ease,opacity .15s ease;
+    background:var(--royal);color:var(--on-royal);cursor:pointer;transition:transform .12s ease,opacity .15s ease;
   }
   .btn:hover{opacity:.92;}
   .btn:active{transform:scale(.97);}
